@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.tmp
+*.tmp.*
+*.state
+*.session.json
+.sender_session_*.json
+.b_sender_*.json
+approach-a-tls-mtls/certs/*.pem
+approach-a-tls-mtls/certs/*.key
+approach-b-envelope/keys/*.pem
+approach-b-envelope/keys/*.key
+test_*.bin
+*.bin
+.DS_Store
